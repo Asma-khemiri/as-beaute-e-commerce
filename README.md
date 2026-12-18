@@ -8,21 +8,21 @@ Transactions MongoDB : mettre `USE_TRANSACTIONS=true` (nécessite un replica set
 ## Screenshots
 
 ### Homepage
-![Homepage](./images/page1.png)
-![Homepage](./images/page2.png)
-![Homepage](./images/page3.png)
+<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/page1.png" width="800">
+<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/page2.png" width="800">
+<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/page3.png" width="800">
 
 ### Products
-![Products](./images/produit1.png)
+<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/produit1.png" width="800">
 
 ### Shopping Cart
-![Shopping Cart](./images/cart.png)
+<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/cart.png" width="800">
 
 ### Admin Dashboard
-![Admin Dashboard](./images/admin.png)
+<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/admin.png" width="800">
 
 ### Login
-![Login](./images/login.png)
+<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/login.png" width="800">
 
 ### Database
-![Database](./images/db.png)
+<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/db.png" width="800">

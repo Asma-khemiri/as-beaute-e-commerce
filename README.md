@@ -5,24 +5,33 @@
 Comptes (mot de passe `password123`) : admin@asmode.tn, manager@asmode.tn, stock@asmode.tn, client@asmode.tn
 Transactions MongoDB : mettre `USE_TRANSACTIONS=true` (nécessite un replica set).
 
+
 ## Screenshots
 
 ### Homepage
-<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/page1.png" width="800">
-<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/page2.png" width="800">
-<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/page3.png" width="800">
+
+![Homepage](https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/page1.png)
+
+![Homepage](https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/page2.png)
+
+![Homepage](https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/page3.png)
 
 ### Products
-<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/produit1.png" width="800">
+
+![Products](https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/produit1.png)
 
 ### Shopping Cart
-<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/cart.png" width="800">
+
+![Shopping Cart](https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/cart.png)
 
 ### Admin Dashboard
-<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/admin.png" width="800">
+
+![Admin Dashboard](https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/admin.png)
 
 ### Login
-<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/login.png" width="800">
+
+![Login](https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/login.png)
 
 ### Database
-<img src="https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/db.png" width="800">
+
+![Database](https://raw.githubusercontent.com/Asma-khemiri/as-beaute-e-commerce/main/images/db.png)

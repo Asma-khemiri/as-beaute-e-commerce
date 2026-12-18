@@ -1,0 +1,1 @@
+const mongoose=require('mongoose');const s=new mongoose.Schema({order:{type:mongoose.Schema.Types.ObjectId,ref:'Order',required:true},number:{type:String,unique:true},amount:Number,status:{type:String,enum:['ISSUED','PAID','CANCELLED'],default:'ISSUED'}},{timestamps:true}); module.exports=mongoose.model('Invoice',s);

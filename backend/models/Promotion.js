@@ -1,0 +1,1 @@
+const mongoose=require('mongoose');const s=new mongoose.Schema({title:{type:String,required:true},discountPercent:Number,startsAt:Date,endsAt:Date,products:[{type:mongoose.Schema.Types.ObjectId,ref:'Product'}]},{timestamps:true}); module.exports=mongoose.model('Promotion',s);

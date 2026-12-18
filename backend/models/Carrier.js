@@ -1,0 +1,1 @@
+const mongoose=require('mongoose');const s=new mongoose.Schema({name:{type:String,required:true},phone:String,zones:[{zone:String,fee:Number}],active:{type:Boolean,default:true}},{timestamps:true}); module.exports=mongoose.model('Carrier',s);

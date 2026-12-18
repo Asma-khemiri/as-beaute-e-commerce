@@ -1,0 +1,1 @@
+const mongoose=require('mongoose');const s=new mongoose.Schema({name:{type:String,required:true},email:String,phone:String,address:String},{timestamps:true}); module.exports=mongoose.model('Supplier',s);

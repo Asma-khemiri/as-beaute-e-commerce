@@ -1,0 +1,1 @@
+const mongoose=require('mongoose');const s=new mongoose.Schema({name:String,email:String,subject:String,body:String,read:{type:Boolean,default:false}},{timestamps:true}); module.exports=mongoose.model('Message',s);

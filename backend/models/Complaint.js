@@ -1,0 +1,1 @@
+const mongoose=require('mongoose');const s=new mongoose.Schema({user:{type:mongoose.Schema.Types.ObjectId,ref:'User'},order:{type:mongoose.Schema.Types.ObjectId,ref:'Order'},subject:String,message:String,status:{type:String,enum:['OPEN','IN_PROGRESS','CLOSED'],default:'OPEN'}},{timestamps:true}); module.exports=mongoose.model('Complaint',s);

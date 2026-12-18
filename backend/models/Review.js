@@ -1,0 +1,1 @@
+const mongoose=require('mongoose');const s=new mongoose.Schema({product:{type:mongoose.Schema.Types.ObjectId,ref:'Product',required:true},user:{type:mongoose.Schema.Types.ObjectId,ref:'User'},rating:{type:Number,min:1,max:5,required:true},comment:String,approved:{type:Boolean,default:true}},{timestamps:true}); module.exports=mongoose.model('Review',s);

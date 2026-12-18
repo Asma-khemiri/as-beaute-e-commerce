@@ -1,0 +1,1 @@
+const mongoose=require('mongoose');const s=new mongoose.Schema({product:{type:mongoose.Schema.Types.ObjectId,ref:'Product'},size:String,color:String,qty:Number,type:{type:String,enum:['IN','OUT','RETURN','ADJUST']},reason:String,ref:String},{timestamps:true}); module.exports=mongoose.model('StockMovement',s);
